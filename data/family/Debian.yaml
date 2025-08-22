@@ -1,0 +1,2 @@
+---
+caddy::caddy_shell: '/usr/sbin/nologin'
